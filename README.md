@@ -12,9 +12,8 @@ Registrar a aprendizagem de forma incremental e apresentar projetos com document
 Veja detalhes completos em [estudos/progresso-formacao.md](estudos/progresso-formacao.md).
 
 - **Bloco 1 — Potencializando Sua Jornada com Inteligência Artificial e Agentes:** 6/6 atividades concluídas (5 cursos básicos totalizando 7h nominais + Live de Lançamento) e validado por exercício prático.
-- **Projetos:** nenhum em implementação.
 
-...
+- **Projetos:** nenhum em implementação.
 
 ## Status
 
@@ -46,11 +45,12 @@ O avanço ocorre em etapas: estudo, planejamento, implementação, validação e
 Fontes de verdade
 -----------------
 
-* **GitHub:** código, documentação técnica, testes e evidências.
-
-* **Notion:** contexto, planejamento, backlog gerencial, sessões e acompanhamento.
+GitHub: código, documentação técnica, testes e evidências.
+Notion: contexto, planejamento, backlog gerencial, sessões e acompanhamento.
 
 Status
 ------
 
-Sprint 00 — estruturação inicial. Nenhum dos três projetos está em implementação.
+Bloco 1 concluído e validado (08/12/2026). Próximo marco: Bloco 2 e Especificação Conversacional da Etapa 1 (Agente Financeiro).
+
+Nenhum dos três projetos está em implementação.
