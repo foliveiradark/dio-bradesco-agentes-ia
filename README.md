@@ -1,6 +1,5 @@
 # Bradesco — Agentes de IA do Zero à Prática
 
-
 Portfólio de estudos e projetos desenvolvidos ao longo da formação **Bradesco — Agentes de IA do Zero à Prática**.
 
 Objetivo
@@ -13,18 +12,26 @@ Progresso da Formação
 
 Veja detalhes completos em [estudos/progresso-formacao.md](estudos/progresso-formacao.md).
 
+- **Cursos básicos concluídos:** 4 (6h nominais na plataforma)
+- **DIO Agent: Nunca Mais Estude Sozinho:** 75% concluído
+- **Projetos:** enhum em implementação (Sprint 00)
+
 Projetos
 --------
 
-* [Assistente Inteligente de Gestão e Operações](/foliveiradark/dio-bradesco-agentes-ia/blob/main/projetos/assistente-gestao-operacoes/README.md) — projeto autoral em discovery.
-* [Detecção de Anomalias em Transações](/foliveiradark/dio-bradesco-agentes-ia/blob/main/projetos/deteccao-anomalias/README.md) — desafio da formação, ainda não iniciado.
-* [Agente Financeiro com MCP](/foliveiradark/dio-bradesco-agentes-ia/blob/main/projetos/agente-financeiro-mcp/README.md) — projeto final da trilha, ainda não iniciado.
+* [Assistente Inteligente de Gestão e Operações](https://github.com/foliveiradark/dio-bradesco-agentes-ia/blob/main/projetos/assistente-gestao-operacoes/README.md) — projeto autoral em discovery.
+
+* [Detecção de Anomalias em Transações](https://github.com/foliveiradark/dio-bradesco-agentes-ia/blob/main/projetos/deteccao-anomalias/README.md) — desafio da formação, ainda não iniciado.
+
+* [Agente Financeiro com MCP](https://github.com/foliveiradark/dio-bradesco-agentes-ia/blob/main/projetos/agente-financeiro-mcp/README.md) — projeto final da trilha, ainda não iniciado.
 
 Organização
 -----------
 
 * `estudos/`: exercícios e registros de aprendizagem.
+
 * `projetos/`: documentação e implementação dos projetos.
+
 * `docs/`: contexto, roadmap, backlog, decisões e handoffs.
 
 Fluxo de trabalho
@@ -36,9 +43,10 @@ Fontes de verdade
 -----------------
 
 * **GitHub:** código, documentação técnica, testes e evidências.
+
 * **Notion:** contexto, planejamento, backlog gerencial, sessões e acompanhamento.
 
 Status
 ------
 
-Sprint 00 — estruturação inicial. Nenhum dos três projetos está em implementação.  
+Sprint 00 — estruturação inicial. Nenhum dos três projetos está em implementação.
