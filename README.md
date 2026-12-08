@@ -7,14 +7,18 @@ Objetivo
 
 Registrar a aprendizagem de forma incremental e apresentar projetos com documentação, evidências e critérios de validação. Este repositório está em construção; planos não significam funcionalidades implementadas.
 
-Progresso da Formação
----------------------
+## Progresso da Formação
 
 Veja detalhes completos em [estudos/progresso-formacao.md](estudos/progresso-formacao.md).
 
-- **Cursos básicos concluídos:** 4 (6h nominais na plataforma)
-- **DIO Agent: Nunca Mais Estude Sozinho:** 75% concluído
-- **Projetos:** enhum em implementação (Sprint 00)
+- **Bloco 1 — Potencializando Sua Jornada com Inteligência Artificial e Agentes:** 6/6 atividades concluídas (5 cursos básicos totalizando 7h nominais + Live de Lançamento) e validado por exercício prático.
+- **Projetos:** nenhum em implementação.
+
+...
+
+## Status
+
+Bloco 1 concluído e validado (08/12/2026). Próximo marco: Bloco 2 e Especificação Conversacional da Etapa 1 (Agente Financeiro).
 
 Projetos
 --------
