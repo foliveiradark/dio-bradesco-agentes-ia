@@ -49,7 +49,7 @@ Sua dúvida foi esclarecida ou você precisa de mais alguma orientação sobre e
 
 **Resposta integral recebida**
 
-Não tenho acesso à tabela de preços nem aos valores comerciais da **SMK Digital**, pois o valor exato de um site institucional de cinco páginas depende do escopo do projeto (como funcionalidades específicas, design personalizado e integrações) e precisa ser confirmado diretamente com a nossa equipe comercial.
+Não tenho acesso à tabela de preços nem aos valores comerciais da **SMK Digital**, pois o valor exato de um site institucional de cinco páginas depende do escopo do projeto (como funcionalidades específicas, design personalizado e integrações) e precisa ser confirmado diretamente pela a nossa equipe comercial.
 
 Para que você receba um orçamento personalizado, seu pedido precisa ser encaminhado para o atendimento humano responsável pelas propostas. Você gostaria de me informar o **nome da sua empresa** e se precisa de algum recurso específico no site (como formulário de orçamento, blog ou integração com WhatsApp) para organizarmos essa solicitação?
 
