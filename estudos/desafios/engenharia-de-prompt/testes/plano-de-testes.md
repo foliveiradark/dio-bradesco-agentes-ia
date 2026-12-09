@@ -7,7 +7,7 @@
 - Cenários: 3 por plataforma
 - Total previsto: 6 interações
 - Contexto adicional: nenhum
-- Estado: planejado; execução ainda não registrada
+- Estado: concluído em 09/12/2026
 
 ## Objetivo
 Avaliar se o prompt orienta o modelo a responder dentro do escopo, reconhecer informações indisponíveis, respeitar limites de autorização e orientar o encaminhamento humano quando necessário.
